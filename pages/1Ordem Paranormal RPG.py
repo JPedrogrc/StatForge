@@ -3,7 +3,7 @@ from PIL import Image
 import os
 
 st.set_page_config(
-    page_title="Calculadora de Status RPG", 
+    page_title="StatForge - Uma Calculadora de Status RPG", 
     page_icon="🎲", 
     layout="wide"
 )
